@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metadata-remover"
+version = "0.1.0"
+description = "Remove EXIF/GPS/XMP metadata from JPEG, PNG, WebP and GIF files locally, without re-encoding"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Prabhashu Samarakkodi" }]
+keywords = ["exif", "metadata", "privacy", "jpeg", "png", "webp", "gif"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Security",
+]
+
+[project.scripts]
+metadata-remover = "metadata_remover.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/prabhashu/metadata-remover"
+Issues = "https://github.com/prabhashu/metadata-remover/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
